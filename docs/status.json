@@ -1,10 +1,50 @@
 {
-  "last_run": "2026-12-11 18:33 UTC",
+  "last_run": "2026-12-12 17:13 UTC",
   "status": "failed",
-  "topic": "Widespread PHP Flaw May Cause Many Site Outages Today",
+  "topic": "GPT-6.3 Astra Works for Over a Day | Tech News \u2014 Dec 12",
   "youtube_url": "",
   "instagram_url": "",
   "history": [
+    {
+      "last_run": "2026-12-12 17:13 UTC",
+      "status": "failed",
+      "topic": "GPT-6.3 Astra Works for Over a Day | Tech News \u2014 Dec 12",
+      "pillar": "AI",
+      "video_type": "long_form",
+      "youtube_url": "",
+      "instagram_url": "",
+      "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
+    },
+    {
+      "last_run": "2026-12-12 17:13 UTC",
+      "status": "failed",
+      "topic": "Learn AI Automation &amp; Workflow Setup | How to Automate Your Work Using AI Tools #shortvideo",
+      "pillar": "Automation",
+      "video_type": "long_form",
+      "youtube_url": "",
+      "instagram_url": "",
+      "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
+    },
+    {
+      "last_run": "2026-12-12 17:13 UTC",
+      "status": "failed",
+      "topic": "You deleted the document. Why is your RAG assistant still quoting it?",
+      "pillar": "DevOps",
+      "video_type": "short",
+      "youtube_url": "",
+      "instagram_url": "",
+      "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
+    },
+    {
+      "last_run": "2026-12-12 17:13 UTC",
+      "status": "failed",
+      "topic": "Windows ki Ye 7 Security Settings ABHI ON Karo! Virus, Malware &amp; Ransomware se Bacho \ud83d\udee1\ufe0f",
+      "pillar": "Cybersecurity",
+      "video_type": "short",
+      "youtube_url": "",
+      "instagram_url": "",
+      "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
+    },
     {
       "last_run": "2026-12-11 18:33 UTC",
       "status": "failed",
@@ -260,46 +300,6 @@
       "status": "failed",
       "topic": "What keeps CTOs up at night? An AI agent\u2019s next move.",
       "pillar": "DevOps",
-      "video_type": "long_form",
-      "youtube_url": "",
-      "instagram_url": "",
-      "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
-    },
-    {
-      "last_run": "2026-12-05 11:03 UTC",
-      "status": "failed",
-      "topic": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-      "pillar": "Cybersecurity",
-      "video_type": "short",
-      "youtube_url": "",
-      "instagram_url": "",
-      "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
-    },
-    {
-      "last_run": "2026-12-05 11:03 UTC",
-      "status": "failed",
-      "topic": "AWS open-sources Strands Stash so Claude Code and Codex can pull context from a single folder",
-      "pillar": "Cloud",
-      "video_type": "short",
-      "youtube_url": "",
-      "instagram_url": "",
-      "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
-    },
-    {
-      "last_run": "2026-12-04 03:30 UTC",
-      "status": "failed",
-      "topic": "The CNCF\u2019s Tech Radar report explores why a boring tool can be a developer\u2019s first recommendation",
-      "pillar": "Cloud",
-      "video_type": "long_form",
-      "youtube_url": "",
-      "instagram_url": "",
-      "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
-    },
-    {
-      "last_run": "2026-12-04 03:30 UTC",
-      "status": "failed",
-      "topic": "The most important indicator in AI hasn\u2019t turned red yet",
-      "pillar": "AI",
       "video_type": "long_form",
       "youtube_url": "",
       "instagram_url": "",
