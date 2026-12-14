@@ -1,10 +1,50 @@
 {
-  "last_run": "2026-12-13 16:30 UTC",
+  "last_run": "2026-12-14 17:54 UTC",
   "status": "failed",
-  "topic": "You deleted the document. Why is your RAG assistant still quoting it?",
+  "topic": "\u201cSupply will always trail demand\u201d: 11 leaders on AI\u2019s pressure on cloud infrastructure",
   "youtube_url": "",
   "instagram_url": "",
   "history": [
+    {
+      "last_run": "2026-12-14 17:54 UTC",
+      "status": "failed",
+      "topic": "\u201cSupply will always trail demand\u201d: 11 leaders on AI\u2019s pressure on cloud infrastructure",
+      "pillar": "Cloud",
+      "video_type": "long_form",
+      "youtube_url": "",
+      "instagram_url": "",
+      "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
+    },
+    {
+      "last_run": "2026-12-14 17:54 UTC",
+      "status": "failed",
+      "topic": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "pillar": "AI",
+      "video_type": "long_form",
+      "youtube_url": "",
+      "instagram_url": "",
+      "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
+    },
+    {
+      "last_run": "2026-12-14 17:54 UTC",
+      "status": "failed",
+      "topic": "5 AI Workflow Tricks Saving 15 Hours Weekly #Shorts",
+      "pillar": "Automation",
+      "video_type": "short",
+      "youtube_url": "",
+      "instagram_url": "",
+      "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
+    },
+    {
+      "last_run": "2026-12-14 17:54 UTC",
+      "status": "failed",
+      "topic": "You deleted the document. Why is your RAG assistant still quoting it?",
+      "pillar": "DevOps",
+      "video_type": "short",
+      "youtube_url": "",
+      "instagram_url": "",
+      "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
+    },
     {
       "last_run": "2026-12-13 16:30 UTC",
       "status": "failed",
@@ -260,46 +300,6 @@
       "status": "failed",
       "topic": "Be10x: Can You Turn AI Automation Into a Money-Making Service?",
       "pillar": "Automation",
-      "video_type": "long_form",
-      "youtube_url": "",
-      "instagram_url": "",
-      "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
-    },
-    {
-      "last_run": "2026-12-07 11:57 UTC",
-      "status": "failed",
-      "topic": "What keeps CTOs up at night? An AI agent\u2019s next move.",
-      "pillar": "DevOps",
-      "video_type": "short",
-      "youtube_url": "",
-      "instagram_url": "",
-      "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
-    },
-    {
-      "last_run": "2026-12-07 11:57 UTC",
-      "status": "failed",
-      "topic": "FBI urges automated defenses against AI-powered cyberattacks",
-      "pillar": "Cybersecurity",
-      "video_type": "short",
-      "youtube_url": "",
-      "instagram_url": "",
-      "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
-    },
-    {
-      "last_run": "2026-12-06 10:45 UTC",
-      "status": "failed",
-      "topic": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-      "pillar": "Cybersecurity",
-      "video_type": "long_form",
-      "youtube_url": "",
-      "instagram_url": "",
-      "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
-    },
-    {
-      "last_run": "2026-12-06 10:45 UTC",
-      "status": "failed",
-      "topic": "We have high output but low confidence: 11 leaders on the AI agent trust problem",
-      "pillar": "Cloud",
       "video_type": "long_form",
       "youtube_url": "",
       "instagram_url": "",
