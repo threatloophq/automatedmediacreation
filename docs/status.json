@@ -1,10 +1,50 @@
 {
-  "last_run": "2026-12-16 13:41 UTC",
+  "last_run": "2026-12-17 08:46 UTC",
   "status": "failed",
-  "topic": "Harvard data breach 2025: alumni, donors and parents affected and what to do now",
+  "topic": "GPT-6.3 Astra privacy tests, scored \ud83d\udd0d",
   "youtube_url": "",
   "instagram_url": "",
   "history": [
+    {
+      "last_run": "2026-12-17 08:46 UTC",
+      "status": "failed",
+      "topic": "GPT-6.3 Astra privacy tests, scored \ud83d\udd0d",
+      "pillar": "AI",
+      "video_type": "long_form",
+      "youtube_url": "",
+      "instagram_url": "",
+      "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
+    },
+    {
+      "last_run": "2026-12-17 08:46 UTC",
+      "status": "failed",
+      "topic": "Nick Bostrom: AI will be a blow to practitioners in philosophy, mathematics and art",
+      "pillar": "Automation",
+      "video_type": "long_form",
+      "youtube_url": "",
+      "instagram_url": "",
+      "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
+    },
+    {
+      "last_run": "2026-12-17 08:46 UTC",
+      "status": "failed",
+      "topic": "Ten Great DevOps Job Opportunities",
+      "pillar": "DevOps",
+      "video_type": "short",
+      "youtube_url": "",
+      "instagram_url": "",
+      "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
+    },
+    {
+      "last_run": "2026-12-17 08:46 UTC",
+      "status": "failed",
+      "topic": "A Battery Giant Switched Off 15 Factories On Purpose",
+      "pillar": "Cybersecurity",
+      "video_type": "short",
+      "youtube_url": "",
+      "instagram_url": "",
+      "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
+    },
     {
       "last_run": "2026-12-16 13:41 UTC",
       "status": "failed",
@@ -260,46 +300,6 @@
       "status": "failed",
       "topic": "Kubernetes 2.0 changes how teams deploy software",
       "pillar": "DevOps",
-      "video_type": "long_form",
-      "youtube_url": "",
-      "instagram_url": "",
-      "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
-    },
-    {
-      "last_run": "2026-12-10 17:08 UTC",
-      "status": "failed",
-      "topic": "Lawmakers Probe Data Security at ID Verification Firms",
-      "pillar": "Cybersecurity",
-      "video_type": "short",
-      "youtube_url": "",
-      "instagram_url": "",
-      "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
-    },
-    {
-      "last_run": "2026-12-10 17:08 UTC",
-      "status": "failed",
-      "topic": "Nvidia just issued a slew of new warnings about problems with its business",
-      "pillar": "Cloud",
-      "video_type": "short",
-      "youtube_url": "",
-      "instagram_url": "",
-      "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
-    },
-    {
-      "last_run": "2026-12-09 15:19 UTC",
-      "status": "failed",
-      "topic": "Anthropic cut over 80% of Claude Code\u2019s system prompt without a measurable drop on coding tests",
-      "pillar": "Cloud",
-      "video_type": "long_form",
-      "youtube_url": "",
-      "instagram_url": "",
-      "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
-    },
-    {
-      "last_run": "2026-12-09 15:19 UTC",
-      "status": "failed",
-      "topic": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
-      "pillar": "AI",
       "video_type": "long_form",
       "youtube_url": "",
       "instagram_url": "",
