@@ -1,10 +1,50 @@
 {
-  "last_run": "2026-12-26 08:56 UTC",
+  "last_run": "2026-12-27 09:17 UTC",
   "status": "failed",
-  "topic": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+  "topic": "Why tech made us feel insane this year",
   "youtube_url": "",
   "instagram_url": "",
   "history": [
+    {
+      "last_run": "2026-12-27 09:17 UTC",
+      "status": "failed",
+      "topic": "Why tech made us feel insane this year",
+      "pillar": "AI",
+      "video_type": "long_form",
+      "youtube_url": "",
+      "instagram_url": "",
+      "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
+    },
+    {
+      "last_run": "2026-12-27 09:17 UTC",
+      "status": "failed",
+      "topic": "Agentic AI resilience requires more than automating SRE firefighting",
+      "pillar": "Automation",
+      "video_type": "long_form",
+      "youtube_url": "",
+      "instagram_url": "",
+      "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
+    },
+    {
+      "last_run": "2026-12-27 09:17 UTC",
+      "status": "failed",
+      "topic": "Best of 2026: OpenAI Expands Into Developer Hardware With Codex Micro Keyboard",
+      "pillar": "DevOps",
+      "video_type": "short",
+      "youtube_url": "",
+      "instagram_url": "",
+      "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
+    },
+    {
+      "last_run": "2026-12-27 09:17 UTC",
+      "status": "failed",
+      "topic": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
+      "pillar": "Cybersecurity",
+      "video_type": "short",
+      "youtube_url": "",
+      "instagram_url": "",
+      "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
+    },
     {
       "last_run": "2026-12-26 08:56 UTC",
       "status": "failed",
@@ -260,46 +300,6 @@
       "status": "failed",
       "topic": "Attestation-Aware Deployment: Bringing Confidential Computing Into Your CI/CD Pipeline",
       "pillar": "DevOps",
-      "video_type": "long_form",
-      "youtube_url": "",
-      "instagram_url": "",
-      "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
-    },
-    {
-      "last_run": "2026-12-20 08:39 UTC",
-      "status": "failed",
-      "topic": "Una contrase\u00f1a dej\u00f3 sin gasolina a la costa este",
-      "pillar": "Cybersecurity",
-      "video_type": "short",
-      "youtube_url": "",
-      "instagram_url": "",
-      "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
-    },
-    {
-      "last_run": "2026-12-20 08:39 UTC",
-      "status": "failed",
-      "topic": "Why JetBrains is betting on a future beyond the IDE",
-      "pillar": "Cloud",
-      "video_type": "short",
-      "youtube_url": "",
-      "instagram_url": "",
-      "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
-    },
-    {
-      "last_run": "2026-12-19 08:23 UTC",
-      "status": "failed",
-      "topic": "Why JetBrains is betting on a future beyond the IDE",
-      "pillar": "Cloud",
-      "video_type": "long_form",
-      "youtube_url": "",
-      "instagram_url": "",
-      "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
-    },
-    {
-      "last_run": "2026-12-19 08:23 UTC",
-      "status": "failed",
-      "topic": "ChatGPT Ab Dekh Bhi Sakta Hai! \ud83d\ude32 GPT-Live-1.2 Aa Gaya | Free Walon Ko Sirf Quip?",
-      "pillar": "AI",
       "video_type": "long_form",
       "youtube_url": "",
       "instagram_url": "",
